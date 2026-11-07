@@ -7,22 +7,38 @@
     "6.2": "Making speedometer and pointer resource pack based",
     "6.2.1": "Fixed issue #3",
     "6.2.2": "Fixed issue with multi digit position in the parser",
+    "6.2.2.1": "Fixed bug related to Create: Aeronautics and probably Create",
     "6.2.3": "Fixed crash issue from 6.2.2 when playing in 1.21.4",
     "6.2.4": "updated to 1.21.5",
     "6.3.0": "updated to 1.21.6, Fixed bug in tokenizer",
     "6.3.1": "Updated to 1.21.7, Configuration Stability",
     "6.4.0": "Updated to 1.21.9",
     "6.4.1": "Added increased the size of the averaging sample size got increased and is configurable as disused in #8",
-    "6.4.2": "Updated to 1.21.10",
-    "6.4.2.1": "Updated to 26.1.2",
-    "6.4.3": "Updated to 26.2",
+    "6.4.2": "Updated to 1.21.10"
+  },
+  "26.1.2" : {
+    "6.4.2.1": "Updated to 26.1.2"
+  },
+  "26.2": {
+    "6.4.3": "Updated to 26.2"
+  },
+  "26.3": {
     "6.4.5": "Updated to 26.3",
     "6.4.6-beta": "Fixed an issue in 6.4.5",
     "6.4.6": "Refined some code components, and fixed keybinds to not conflict with Minecraft"
   },
   "promos": {
-    "1.21-latest": "6.2.2",
-    "1.21-recommended": "6.2.2",
+    "1.21-latest": "6.2.2.1",
+    "1.21-recommended": "6.2.2.1",
+    
+    "1.21.1-latest": "6.2.2.1",
+    "1.21.1-recommended": "6.2.2.1",
+    
+    "1.21.2-latest": "6.2.2.1",
+    "1.21.2-recommended": "6.2.2.1",
+    
+    "1.21.3-latest": "6.2.2.1",
+    "1.21.3-recommended": "6.2.2.1",
 
     "1.21.4-latest": "6.3.1",
     "1.21.4-recommended": "6.3.1",
