@@ -3,7 +3,6 @@ package me.zacharias.speedometer;
 import com.mojang.blaze3d.platform.NativeImage;
 import com.mojang.blaze3d.vertex.ByteBufferBuilder;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.resources.Identifier;
 
 import javax.imageio.ImageIO;
@@ -78,17 +77,17 @@ public class ImageHandler {
     }
 
     public static void register(Identifier location, BufferedImage img) {
-        try {
+        /*try {
             ByteArrayOutputStream out = new ByteArrayOutputStream();
             ImageIO.write(img, "png", out);
             DynamicTexture dt = new DynamicTexture(() -> "png", NativeImage.read(out.toByteArray()));
-            Minecraft.getInstance().getTextureManager().register(location, dt);
+            Minecraft.getInstance().getTextureManager().registerProvider(location, );
             out.close();
         }catch (Exception ex)
         {
             LOGGER.error("Failed to register image for " + location.toString());
             LOGGER.error(ex.getMessage());
             Config.setDisableVisualSpeedometer(true);
-        }
+        }*/
     }
 }
