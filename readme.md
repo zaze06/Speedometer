@@ -19,11 +19,11 @@ Or [Modrinth](https://modrinth.com/mod/speedometer/versions)
    * Download the source code from GitHub page [master.zip](https://github.com/zaze06/Speedometer/archive/refs/heads/master.zip)
      * unzip the folder
 2. Open the folder
-3. Run `gradlew build`(Windows cmd) or `./gradlew build`(Linux, MacOS, Windows powershell)
+3. Run `gradlew shadowjar`(Windows cmd) or `./gradlew shadowjar`(Linux, MacOS, Windows powershell)
 4. the compiled version will be in
    * Fabic: `fabric/build/libs`
    * NeoForge: `neoforged/build/libs`
-   * Forge: `forge/build/libs`
+   * Forge: `forge/build/libs` (No longer being built/updated)
 
 ## Forge Support Transition
 As of version 1.21 I chose to no longer support Forge in fevour of NeoForged
